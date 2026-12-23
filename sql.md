@@ -72,9 +72,13 @@ TIME        --> Thời gian, định dạng HH:MM:SS
 ```sql
 CREATE DATABASE a1k53;
 ```
+**Giải thích:** `CREATE DATABASE` dùng để tạo một cơ sở dữ liệu mới. Ở đây, cơ sở dữ liệu có tên là `a1k53`.
+
 ```sql
 USE a1k53;
 ```
+**Giải thích:** `USE` dùng để chọn cơ sở dữ liệu đang làm việc. Sau lệnh này, các thao tác tạo bảng và truy vấn dữ liệu đều được thực hiện trong `a1k53`.
+
 ```sql
 CREATE TABLE bangdiem (
   mahs VARCHAR (4),
@@ -84,17 +88,29 @@ CREATE TABLE bangdiem (
   diemanh REAL
 );
 ```
+**Giải thích:** `CREATE TABLE bangdiem` dùng để tạo bảng `bangdiem`. Bảng có năm trường:
+- `mahs`: mã học sinh, kiểu chuỗi tối đa 4 ký tự.
+- `hoten`: họ tên, kiểu chuỗi tối đa 128 ký tự.
+- `diemtoan`, `diemvan`, `diemanh`: điểm ba môn, đều dùng kiểu số thực `REAL`.
+
 ```sql
 ALTER TABLE bangdiem ADD PRIMARY KEY (mahs);
 ```
+**Giải thích:** `ALTER TABLE` dùng để thay đổi cấu trúc bảng. Lệnh này thêm khóa chính cho trường `mahs`, nghĩa là mã học sinh phải duy nhất và không được để trống.
+
 ```sql
 INSERT INTO bangdiem VALUES 
   ('0001', 'Nguyễn Văn A', 8, 8, 8), 
   ('0002', 'Trần Thị B', 9, 9, 9);
 ```
+**Giải thích:** `INSERT INTO` dùng để chèn dữ liệu vào bảng `bangdiem`. Mỗi bộ giá trị tương ứng với các trường theo thứ tự `mahs`, `hoten`, `diemtoan`, `diemvan`, `diemanh`. Chuỗi kí tự phải đặt trong dấu nháy đơn.
+
 ```sql
 SELECT * FROM bangdiem;
 ```
+**Giải thích:** `SELECT *` yêu cầu lấy tất cả các trường trong bảng `bangdiem`; `FROM bangdiem` xác định dữ liệu được lấy từ bảng này.
+
 ```sql
-DESCRIBE bangdiem
+DESCRIBE bangdiem;
 ```
+**Giải thích:** `DESCRIBE` hiển thị cấu trúc của bảng `bangdiem`, gồm tên trường, kiểu dữ liệu, khóa chính và các thuộc tính khác của từng trường.
