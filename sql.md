@@ -68,3 +68,28 @@ TIME        --> Thời gian, định dạng HH:MM:SS
 - Khóa chính: Mã học sinh
 
 ### Câu 2: Tạo một cơ sở dữ liệu với bảng điểm trên
+**Trường hợp 1:**
+```sql
+CREATE DATABASE a1k53;
+```
+```sql
+USE a1k53;
+```
+```sql
+CREATE TABLE bangdiem (
+  mahs VARCHAR (4),
+  hoten VARCHAR (128),
+  diemtoan REAL,
+  diemvan REAL,
+  diemanh REAL
+);
+ALTER TABLE bangdiem ADD PRIMARY KEY (mahs);
+```
+```sql
+INSERT INTO bangdiem VALUES 
+  ('0001', 'Nguyễn Văn A', 8, 8, 8), 
+  ('0002', 'Trần Thị B', 9, 9, 9);
+```
+```sql
+SELECT * FROM bangdiem;
+```
