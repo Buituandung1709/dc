@@ -83,6 +83,8 @@ CREATE TABLE bangdiem (
   diemvan REAL,
   diemanh REAL
 );
+```
+```sql
 ALTER TABLE bangdiem ADD PRIMARY KEY (mahs);
 ```
 ```sql
