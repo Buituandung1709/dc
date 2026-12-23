@@ -95,3 +95,6 @@ INSERT INTO bangdiem VALUES
 ```sql
 SELECT * FROM bangdiem;
 ```
+```sql
+DESCRIBE bangdiem
+```
