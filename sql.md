@@ -68,7 +68,7 @@ TIME        --> Thời gian, định dạng HH:MM:SS
 - Khóa chính: Mã học sinh
 
 ### Câu 2: Tạo một cơ sở dữ liệu với bảng điểm trên
-**Trường hợp 1:**
+**Trường hợp 2:**
 ```sql
 CREATE DATABASE a1k53;
 ```
