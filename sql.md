@@ -1,4 +1,4 @@
-### Các lệnh trong SQL
+## Các lệnh trong SQL
 ```sql
 CREATE DATABASE <tên CSDL>;         --> Tạo CSDL mới
 CREATE TABLE <tên bảng> (           --> Tạo bảng mới
@@ -23,7 +23,7 @@ UPDATE <tên bảng>                   --> Cập nhật bảng
   SET <tên trường> = <giá trị>      --> Đặt giá trị vào trường
   WHERE <điều kiện>                 --> Với điều kiện
 ```
-### Kiểu dữ liệu trong SQL
+## Kiểu dữ liệu trong SQL
 ```sql
 CHAR (n)    --> Xâu kí tự có độ dài cố định n kí tự
 VARCHAR (n) --> Xâu kí tự có độ dài không quá n kí tự
@@ -33,8 +33,8 @@ REAL        --> Số thực
 DATE        --> Ngày tháng, định dạng YYYY-MM-DD
 TIME        --> Thời gian, định dạng HH:MM:SS
 ```
-### Bài tập áp dụng (A4 và A5 chung đề)
-Câu 1: Vẽ bảng điểm cá nhân với 2 bản ghi. Xác định kiểu dữ liệu và khoá của bảng trên
+## Bài tập áp dụng (A4 và A5 chung đề)
+### Câu 1: Vẽ bảng điểm cá nhân với 2 bản ghi. Xác định kiểu dữ liệu và khoá của bảng trên
 
 **Trường hợp 1:** Bảng điểm 1 môn
 | Mã học sinh | Họ tên | Điểm TX 1 | Điểm TX 2 | Điểm TX 3 | Điểm TX 4 | Điểm giữa kì | Điểm cuối kì |
@@ -60,4 +60,4 @@ Câu 1: Vẽ bảng điểm cá nhân với 2 bản ghi. Xác định kiểu d�
   + Điểm các môn: Số thực
 - Khóa chính: Mã học sinh
 
-Câu 2: Tạo một cơ sở dữ liệu với bảng điểm trên
+### Câu 2: Tạo một cơ sở dữ liệu với bảng điểm trên
