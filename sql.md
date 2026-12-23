@@ -1,27 +1,34 @@
 ## Các lệnh trong SQL
 ```sql
 CREATE DATABASE <tên CSDL>;         --> Tạo CSDL mới
+
 CREATE TABLE <tên bảng> (           --> Tạo bảng mới
   <tên trường> <kiểu dữ liệu>,      --> Tạo trường với kiểu dữ liệu
   ...
   <tên trường> <kiểu dữ liệu>       --> Trường cuối cùng không có dấu ,
-); 			        
+);
+
 ALTER TABLE <tên bảng>              --> Sửa thông tin bảng
   ADD PRIMARY KEY (<tên trường>);   --> Thêm trường làm khóa chính
-USE <tên CSDL>                      --> Chọn CSDL để sử dụng
+
+USE <tên CSDL>;                     --> Chọn CSDL để sử dụng
+
 SELECT <dữ liệu cần lấy>            --> Chọn dữ liệu cần lấy
   FROM <tên bảng>                   --> Từ bảng
   WHERE <điều kiện>                 --> Với điều kiện
   ORDER BY <tên trường>;            --> Sắp xếp
+
 INSERT INTO <tên bảng> VALUES       --> Chèn vào bảng với giá trị
   (a, b, c,...),                    --> Các giá trị cách nhau bởi dấu phẩy, mỗi giá trị ứng với các trường của bảng theo thứ tự từ trái sang phải
   ...
   (a, b, c,...);                    --> Kết thúc bằng dấu ;
+
 DELETE FROM <tên bảng>              --> Xóa từ bảng
   WHERE <điều kiện>;                --> Với điều kiện
+
 UPDATE <tên bảng>                   --> Cập nhật bảng
   SET <tên trường> = <giá trị>      --> Đặt giá trị vào trường
-  WHERE <điều kiện>                 --> Với điều kiện
+  WHERE <điều kiện>;                --> Với điều kiện
 ```
 ## Kiểu dữ liệu trong SQL
 ```sql
